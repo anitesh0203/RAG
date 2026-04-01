@@ -1,0 +1,6 @@
+# .gitignore
+.env
+repos/
+chroma_store/
+__pycache__/
+*.pyc
